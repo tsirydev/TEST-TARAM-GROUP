@@ -1,4 +1,4 @@
-# Test Taram Group - Site Web
+# Test - Site Web
 
 Site web créé avec Next.js et Tailwind CSS selon les maquettes fournies.
 
